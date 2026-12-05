@@ -107,7 +107,7 @@ All PNG decoding, encoding, filtering, image representation, and steganography f
 From the project root directory:
 
 ```bash
-javac -d out pngutil/*.java
+javac -d out src/pngutil/*.java
 ```
 
 ### Execution
